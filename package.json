@@ -1,0 +1,23 @@
+{
+  "name": "level-build-plugin",
+  "version": "0.1.0",
+  "description": "Plugin that makes AI-built game levels trustworthy: principles, tool skills and checks in one package.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "skills",
+    "scripts",
+    "README.md",
+    "README-EN.md",
+    "DEVLOG.md",
+    "AGENTS.md",
+    "local.example.json",
+    "opencode.example.jsonc"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
