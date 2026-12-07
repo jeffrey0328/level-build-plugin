@@ -1,0 +1,6 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // A plugin directory under the app's global plugins folder is discovered
+  // automatically. Use this entry only when the plugin lives somewhere else.
+  "plugins": ["<PLACEHOLDER: path to the level-build-plugin directory>"]
+}

@@ -1,0 +1,7 @@
+{
+  "engine_cmd": "<PLACEHOLDER: path to the editor command-line executable>",
+  "bridge_url": "<PLACEHOLDER: url of the editor bridge>",
+  "bridge_server": "unreal-mcp",
+  "python": "<PLACEHOLDER: python executable>",
+  "houdini_hython": "<PLACEHOLDER: path to hython>"
+}

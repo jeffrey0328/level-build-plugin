@@ -1,0 +1,9 @@
+{
+  "target": "Content/Maps/Sample.umap",
+  "asset": "/Game/Maps/Sample",
+  "written_by": "headless-editor",
+  "read_back_by": "headless-editor",
+  "items": [
+    { "what": "actor count", "expected": 12, "actual": 11 }
+  ]
+}

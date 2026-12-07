@@ -1,0 +1,9 @@
+# Machine-local values: never committed.
+local.json
+
+# Runtime and tooling output.
+node_modules/
+.reports/
+*.log
+__pycache__/
+*.pyc
