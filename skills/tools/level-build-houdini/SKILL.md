@@ -2,11 +2,11 @@
 name: level-build-houdini
 description: >-
   Load before generating or exporting procedural assets with Houdini for a level:
-  building or editing a Houdini project, cooking and exporting FBX, geometry, caches
-  or textures, and reading the outputs back in a new headless session. Covers picking
-  the version and the driver, keeping the project editable, the export steps, and the
-  read-back that proves an export. Also load when a Houdini run fails to start or
-  looks unlicensed.
+  building or editing a Houdini project, cooking and exporting FBX, geometry, caches,
+  textures or material-layer weight maps, and reading the outputs back in a new
+  headless session. Covers picking the version and the driver, keeping the project
+  editable, the export steps, and the read-back that proves an export. Also load
+  when a Houdini run fails to start or looks unlicensed.
 ---
 
 # Level build: Houdini
@@ -26,7 +26,7 @@ reading it back in a new headless session.
 
 | Task | Read first |
 | --- | --- |
-| Create or edit a project, cook its outputs, export FBX, native geometry, caches or textures | `references/generate-and-export.md` |
+| Create or edit a project, cook its outputs, export FBX, native geometry, caches, textures or material-layer weights | `references/generate-and-export.md` |
 | Reload a saved project, read back an export, build previews, report what was verified | `references/verify-outputs.md` |
 | Improving this skill from observed use | `references/update-loop.md` |
 | Editing, renaming or moving a file in `references/` or `examples/`, or a cited `##` heading | `references/cross-reference.md` first |
