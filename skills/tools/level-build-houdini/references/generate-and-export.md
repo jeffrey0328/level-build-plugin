@@ -1,12 +1,13 @@
 # Generate and export with Houdini
 
-**How to read:** steps 1–8 apply to every generation or export task; § Version and license check when a run fails to start or looks unlicensed.
+**How to read:** steps 1–8 apply to every generation or export task; § Material-layer weights when the delivery carries material layers; § Version and license check when a run fails to start or looks unlicensed.
 
 | Need | Section |
 | --- | --- |
 | Pick the Houdini version and the way to drive it | § Pick the version and the driver |
 | Build a new project or edit an existing one | § Build or edit the project |
 | Cook, then export FBX, native geometry, caches, textures | § Cook, then export |
+| Bake material-layer weights and an ID map | § Material-layer weights |
 | Confirm version, license category and headless state | § Version and license check |
 
 ## Pick the version and the driver
@@ -28,6 +29,12 @@
    - **Native geometry and caches:** call `geometry().saveToFile()` on the output node.
    - **Textures:** bake them from a Houdini bake node, or read cooked attributes or sampled values with `hython` and write the image yourself.
 8. Export paths inside the project go under `$HIP/Export/…`, so the project and its outputs move together.
+
+## Material-layer weights
+
+9. Bake the continuous weights from the UV domain that matches the mesh, and record the channel order and the image orientation.
+10. A four-layer blend can encode its four layers into linear RGBA; check that the weights of each pixel sum to about 1.
+11. When an ID map is delivered as well, take the discrete color from the dominant layer and let the continuous weights carry the material gradients.
 
 ## Version and license check
 

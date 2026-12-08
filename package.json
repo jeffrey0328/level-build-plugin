@@ -1,6 +1,6 @@
 {
   "name": "level-build-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Plugin that makes AI-built game levels trustworthy: principles, tool skills and checks in one package.",
   "type": "module",
   "exports": {
