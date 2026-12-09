@@ -5,7 +5,7 @@ Read it before editing a file; update it after any cross-reference change.
 
 | File | Referenced by |
 | --- | --- |
-| `references/usage.md` | `SKILL.md` Route |
+| `references/usage.md` | `SKILL.md` Route; `memory/pitfalls.md` Log (two entries name its §) |
 | `references/tool-map.md` | `SKILL.md` Route; `references/usage.md` § The tool map |
 | `references/update-loop.md` | `SKILL.md` Route |
 | `examples/case-index.md` | `SKILL.md` Layers |
