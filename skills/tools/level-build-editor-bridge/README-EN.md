@@ -24,6 +24,8 @@ Steps:
 - A plain list of what is not evidence: a success reply and a picture of the editor window are not the level's state.
 - Tool names and arguments come only from what the bridge advertises in the session, never from memory.
 - A slot for the tool map: which bridge tool does what and what it can read back, filled from real runs only.
+- When the bridge answers from the wrong project: find which editor owns the port, guide a port change in project settings, and reconnect to the right editor.
+- Full size of a world-partition landscape: enumerate every proxy descriptor (unloaded ones included) to compute the full heightmap resolution, not the loaded window.
 
 ## How to use
 
@@ -34,6 +36,8 @@ Resident: it loads when a conversation turns to changing a level in the running 
 | "Place street lamps along both sides of the plaza in the editor" | The doctor runs first, the advertised tools are read, each change is read back, and the evidence is handed over |
 | "The bridge does not connect" | The doctor result is reported; the level file is never written directly to work around it |
 | "What does this bridge tool do?" | The tool map is consulted; when nothing is recorded, the answer is that it was never confirmed |
+| "The bridge connects but the project is wrong" | The editor owning the port is identified, a port change in project settings is guided, and the project is re-verified after reconnecting |
+| "How big is the landscape, what size heightmap to export?" | Every landscape proxy descriptor is enumerated to compute the full resolution and the export size |
 
 ## Common changes
 
